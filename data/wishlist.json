@@ -107,10 +107,11 @@
       "price": 16,
       "priority": "love",
       "notes": "2XL",
-      "image": "https://teeturtle.com/cdn/shop/files/LAT-JH-Mystical-UrRu_4200x4200_d395f79c-edec-4516-aa1e-de3ca0c06912.jpg?v=1754490759",
+      "image": "images/mx3j2bbno51d.jpg",
       "customImage": false,
       "added": "2026-11-30T17:14:06.419Z",
-      "previewFetched": false
+      "previewFetched": true,
+      "imageSource": "https://teeturtle.com/cdn/shop/files/LAT-JH-Mystical-UrRu_4200x4200_d395f79c-edec-4516-aa1e-de3ca0c06912.jpg?v=1754490759"
     }
   ]
 }

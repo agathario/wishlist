@@ -125,6 +125,18 @@
       "added": "2026-11-30T17:16:35.790Z",
       "previewFetched": true,
       "imageSource": "https://i.etsystatic.com/38848107/r/il/16a658/8678450289/il_1080xN.8678450289_jhro.jpg"
+    },
+    {
+      "id": "mx3j7h1bkk8u",
+      "url": "https://tomboyx.com/products/sleep-jogger-starry-night-sleep-jogger-starry-night",
+      "name": "Fancy pants",
+      "price": 55,
+      "priority": "love",
+      "notes": "Cyber monday deal 30% off\n3XL",
+      "image": "https://tomboyx.com/cdn/shop/files/Starry_Night_Sleep_Jogger_2.jpg?v=1794857563&width=2048",
+      "customImage": false,
+      "added": "2026-11-30T17:18:07.103Z",
+      "previewFetched": false
     }
   ]
 }
